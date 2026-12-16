@@ -11,4 +11,4 @@ First-year Computer Science student at Egyptian Chinese University (ECU) focused
 - **AI & Automation:** Ollama (local inference), REST APIs, Model Context Protocol (MCP), Antigravity CLI
 - **Tools:** Git, GitHub, VS Code, Google Cloud CLI, Tkinter
 
-**Connect:** [LinkedIn](YOUR_LINKEDIN_URL) · Abdelrahman.Sherif.Helmy@gmail.com
+**Connect:** [LinkedIn](www.linkedin.com/in/abdelrahman-sherif-helmy) · Abdelrahman.Sherif.Helmy@gmail.com
