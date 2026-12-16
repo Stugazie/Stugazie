@@ -1,19 +1,14 @@
-## Hi there 👋
+### Hi, I'm Abdelrahman Sherif
 
-- 🔭 I’m currently working on a project
-- 🌱 I’m currently learning C++
-  
-<!--
-**Stugazie/Stugazie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Computer Science student at Egyptian Chinese University (ECU) focused on **AI automation, local LLM workflows, and Python developer tooling**.
 
-Here are some ideas to get you started:
+**Currently building**
+- **Local-LLM Auto-Documenter (Python CLI + MCP Server):** Uses `qwen2.5-coder:3b` via Ollama's REST API with structured JSON validation to generate repo documentation—and exposes itself as a local `stdio` MCP tool for hybrid cloud-to-local workflows.
+- **3D Indie Game — Agentic Workflow Benchmark:** Tracking prompt efficiency, visual diffs, and iteration time using Antigravity CLI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Core Stack**
+- **Languages:** Python, C++, PowerShell
+- **AI & Automation:** Ollama (local inference), REST APIs, Model Context Protocol (MCP), Antigravity CLI
+- **Tools:** Git, GitHub, VS Code, Google Cloud CLI, Tkinter
+
+**Connect:** [LinkedIn](YOUR_LINKEDIN_URL) · Abdelrahman.Sherif.Helmy@gmail.com
